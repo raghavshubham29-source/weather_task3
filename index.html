@@ -1,20 +1,37 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Weather App</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Intelligence Dashboard</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <div class="container">
-        <h1>Weather App</h1>
 
-        <input type="text" id="city" placeholder="Enter City Name">
-        <button onclick="getWeather()">Search</button>
+        <h1>🌦 Weather Dashboard</h1>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter City Name"
+            >
+            <button onclick="getWeather()">
+                Search
+            </button>
+        </div>
 
         <div id="weatherResult"></div>
+
+        <div id="forecastResult"></div>
+
+        <div id="newsResult"></div>
+
     </div>
 
-    <script src="script.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
